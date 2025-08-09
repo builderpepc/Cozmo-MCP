@@ -197,6 +197,7 @@ async def stop_all_motors() -> str:
     
     return await asyncio.to_thread(_stop_motors)
 
+# TODO this code is ai-generated and does not work properly! the Light class does not exist.
 @mcp.tool()
 async def set_backpack_lights(r: int, g: int, b: int) -> str:
     """
