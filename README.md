@@ -1,3 +1,5 @@
+[![MSeeP.ai Security Assessment Badge](https://mseep.net/pr/builderpepc-cozmo-mcp-badge.png)](https://mseep.ai/app/builderpepc-cozmo-mcp)
+
 # Cozmo-MCP
 
 A basic [MCP](https://modelcontextprotocol.io/docs/getting-started/intro) server made with [FastMCP](https://github.com/jlowin/fastmcp) that allows MCP clients like [Claude Desktop](https://claude.ai/download) to control a [Cozmo](https://anki.bot/pages/meet-cozmo) robot (a product of Digital Dream Labs and Anki). This MCP server uses the [PyCozmo](https://github.com/zayfod/pycozmo) library to connect to and interact with the Cozmo robot.
